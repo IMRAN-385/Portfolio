@@ -323,12 +323,23 @@ export default function Home() {
                   ))}
                 </div>
 
-                <Link
-                  className="details-button"
-                  href={`/projects/${project.slug}`}
-                >
-                  View Details →
-                </Link>
+                <div className="card-actions">
+                  <Link
+                    className="details-button"
+                    href={`/projects/${project.slug}`}
+                  >
+                    View Details →
+                  </Link>
+
+                  <a
+                    className="outline-button card-outline-button"
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+                </div>
               </article>
             ))}
           </div>

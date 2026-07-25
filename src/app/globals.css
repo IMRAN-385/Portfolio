@@ -575,11 +575,27 @@ main {
 
 .details-button {
   display: inline-block;
-  margin-top: 15px;
   color: #d8ccff;
   font-size: 10px;
   font-weight: 700;
   transition: transform 0.2s ease;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.card-outline-button {
+  padding: 8px 10px;
+  color: #d8ccff;
+  font-size: 10px;
+  font-weight: 700;
+  border: 1px solid var(--line);
+  border-radius: 7px;
 }
 
 /* Writing */
