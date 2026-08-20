@@ -90,12 +90,12 @@ export default function PremiumHero() {
 
         <div className="hero-cta-group">
           <a
-            href="/resume.pdf"
+            href="/public/Resume_Imran_Kabir_Full_Stack_Developer.pdf"
             download
             className="hero-cta lime-cta"
             data-cursor="DOWNLOAD RESUME"
           >
-            Download Resume <span>↘</span>
+            Download  <span>↘</span>
           </a>
 
           <a

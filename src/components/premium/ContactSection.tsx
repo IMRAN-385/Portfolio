@@ -4,8 +4,8 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 
 const email = "imranhimel385@gmail.com";
-const phone = "+880 1712 345678";
-const whatsapp = "+880 1712 345678";
+const phone = "+880 1709155459";
+const whatsapp = "+880 1709155459";
 
 export default function ContactSection() {
   const [copied, setCopied] = useState(false);

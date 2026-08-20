@@ -19,7 +19,7 @@ export default function PremiumNavbar() {
     >
       <a className="premium-brand" href="#home" data-cursor="HOME">
         <span className="premium-logo" aria-hidden="true">
-          <span className="premium-logo-inner">IK</span>
+          <span className="premium-logo-inner">I.K</span>
         </span>
 
         <span className="premium-brand-text">
@@ -37,7 +37,7 @@ export default function PremiumNavbar() {
       </nav>
 
       <a
-        href="/resume.pdf"
+        href="/public/Resume_Imran_Kabir_Full_Stack_Developer.pdf"
         download
         className="nav-resume"
         data-cursor="DOWNLOAD"
